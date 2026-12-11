@@ -56,7 +56,28 @@ Box-only pieces (cron, watchdog, keepalive, venv, pid/lock files) are not in thi
 * Options: Yahoo option chains (bid/ask, last-trade time), refreshed about every 2.5 minutes. Contracts are priced with Black-Scholes on the live underlying, using IV inverted from the bid/ask mid. If the chain looks delayed, IV is inverted against the underlying at the chain's quote time. Buys fill at model ask + $0.01, sells at model bid − $0.01, plus $0.65 per contract. Long premium or defined-risk spreads only. Option positions are closed 15 minutes before the cash close.
 * Crypto: Coinbase Exchange public REST for candles, bid/ask, and the L2 book. OKX public API for perp funding rates. Buys fill at the ask, sells at the bid, ±1 bp, plus a 0.25% taker fee per side. Spot, long-only.
 
-No API keys. The `data-probe` workflow checks these sources from a GitHub-hosted runner. Primaries that fail there get a free no-key fallback; that result is recorded in this file after the probe.
+No API keys. Nothing was blocked from the GitHub-hosted runner, so the adapters are unchanged.
+
+## Runner data check
+
+Probed from a GitHub-hosted runner (`52.173.180.40`) on 2026-12-11: [data-probe run](https://github.com/JH36-BH/trading-2/actions/runs/48698461420).
+
+| source | result |
+|---|---|
+| yfinance daily SPY, NVDA, AMD, ^VIX | pass (255 rows) |
+| yfinance 1-minute SPY, NVDA, QQQ | pass (1950 rows) |
+| yfinance SPY option chain | pass (expiry 2026-12-11, 187 calls / 159 puts, bid and ask present) |
+| Coinbase BTC-USD ticker, 1-minute candles, L2 book | pass |
+| OKX BTC-USDT-SWAP funding (current + 30 history) | pass |
+
+Yahoo's chart API and Kraken's public ticker/OHLC also answered. They are not wired in, because the primaries worked. If a later probe fails, switch that feed to the one that still answers and record it here. Do not add a paid key.
+
+## What already ran
+
+* Bootstrap session (12 minutes, then handoff): https://github.com/JH36-BH/trading-2/actions/runs/48698461489
+* Long session it started: https://github.com/JH36-BH/trading-2/actions/runs/48700138341
+
+The bootstrap resumed 37 agents and C07's three crypto trades, pushed the ledger after every loop, published the dashboard, committed `reports/2026-12-10.md` and `.json`, released the lease, and dispatched the next run (HTTP 204). The next run's heartbeat was on the dashboard about 40 seconds later, still with those three trades. Clean handoffs after that are every 5 hours. A killed runner is picked up by the 5-minute schedule once the 3-minute lease expires; GitHub sometimes delays that cron, especially on a new workflow.
 
 ## Dashboard
 
