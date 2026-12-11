@@ -1,0 +1,86 @@
+# Paper-trading engine. One job at a time. Each job trades for up to 5 hours,
+# pushes state/desk.sqlite to the `state` branch after every loop, then
+# workflow_dispatch's the next job before GitHub's 6-hour limit. The schedule
+# is only a backstop: if a handoff is missed, the next tick starts the engine
+# when the lease is free. Pending ticks are replaced, not stacked, so the
+# Actions tab shows cancelled runs while a session is healthy. That is expected.
+name: paper-engine
+
+on:
+  workflow_dispatch:
+    inputs:
+      max_minutes:
+        description: "Minutes before handoff. auto = 12 on the first boot, else 300."
+        required: false
+        default: "auto"
+        type: string
+      handoff:
+        description: "Dispatch the next session before exiting"
+        required: false
+        default: "true"
+        type: string
+  # SCHEDULE_BEGIN
+  schedule:
+    - cron: "*/5 * * * *"
+  # SCHEDULE_END
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/paper-engine.yml"
+      - "ops/session.py"
+      - "ops/state_store.py"
+      - "ops/publish_main.py"
+      - "desk/**"
+      - "run_engine.py"
+      - "report.py"
+      - "dashboard.py"
+      - "requirements.txt"
+
+concurrency:
+  group: paper-trading-engine
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  trade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Stop if the competition is over
+        id: gate
+        run: |
+          if [ -f COMPETITION_CLOSED ]; then
+            echo "closed=true" >> "$GITHUB_OUTPUT"
+            echo "competition closed"
+          else
+            echo "closed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v5
+        if: steps.gate.outputs.closed != 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - name: Install
+        if: steps.gate.outputs.closed != 'true'
+        run: pip install -r requirements.txt
+
+      - name: Trade
+        if: steps.gate.outputs.closed != 'true'
+        env:
+          PYTHONUNBUFFERED: "1"
+          DESK_MAX_MINUTES: ${{ github.event.inputs.max_minutes || 'auto' }}
+          DESK_HANDOFF: ${{ github.event.inputs.handoff || 'true' }}
+          DESK_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python ops/session.py

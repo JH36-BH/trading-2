@@ -1,0 +1,32 @@
+# Confirms Yahoo, Coinbase, and OKX answer from a GitHub-hosted runner.
+name: data-probe
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "ops/probe_data.py"
+      - ".github/workflows/data-probe.yml"
+      - "desk/data.py"
+      - "requirements.txt"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements.txt
+      - run: pip install -r requirements.txt
+      - name: Probe
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: python ops/probe_data.py
