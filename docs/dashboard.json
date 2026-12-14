@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T11:42:39-05:00",
+  "last_updated": "2026-12-14T11:44:38-05:00",
   "paper_only": true,
   "repo": "JH36-BH/trading-2",
   "competition": {
@@ -17,8 +17,8 @@
   },
   "engine": {
     "status": "ok",
-    "last_heartbeat": "2026-12-14T11:42:36-05:00",
-    "heartbeat_age_sec": 3.3,
+    "last_heartbeat": "2026-12-14T11:44:36-05:00",
+    "heartbeat_age_sec": 2.7,
     "data_errors": {
       "stock": 0,
       "crypto": 0,
@@ -28,7 +28,7 @@
       "QQQ": 916,
       "SPY": 902
     },
-    "loop_sec": 2.9,
+    "loop_sec": 2.3,
     "run_id": "49278435955",
     "run_url": "https://github.com/JH36-BH/trading-2/actions/runs/49278435955"
   },
@@ -38063,23 +38063,15 @@
       "class": "stock",
       "strategy": "15-min opening-range breakout long on high-beta names, stop at range midpoint, 2R target, flat by close",
       "is_benchmark": false,
-      "cash": 1986.17,
+      "cash": 2962.72,
       "equity": 2963.02,
       "total_pct": -1.2327,
       "total_pnl_usd": -36.98,
       "today_pct": -0.784,
-      "trades": 5,
-      "win_rate_pct": 50.0,
+      "trades": 6,
+      "win_rate_pct": 33.3,
       "max_drawdown_pct": -1.3464,
-      "open_positions": [
-        {
-          "symbol": "AMD",
-          "qty": 2.306,
-          "avg_price": 433.76510026855465,
-          "asset_type": "stock",
-          "meta": {}
-        }
-      ],
+      "open_positions": [],
       "last_20_trades": [
         {
           "id": 50,
@@ -38140,6 +38132,18 @@
           "notional": 1000.2623212192871,
           "realized_pnl": 0.0,
           "reason": "break OR high 431.30"
+        },
+        {
+          "id": 259,
+          "ts": "2026-12-14T11:43:35-05:00",
+          "symbol": "AMD",
+          "side": "SELL",
+          "qty": 2.306,
+          "price": 423.48290235595704,
+          "fee": 0.0,
+          "notional": 976.551572832837,
+          "realized_pnl": -23.71074838645009,
+          "reason": "ORB stop (mid)"
         }
       ],
       "equity_curve": [
