@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T13:48:16-05:00",
+  "last_updated": "2026-12-22T14:04:15-05:00",
   "paper_only": true,
   "repo": "JH36-BH/trading-2",
   "competition": {
@@ -17,8 +17,8 @@
   },
   "engine": {
     "status": "ok",
-    "last_heartbeat": "2026-12-22T13:48:11-05:00",
-    "heartbeat_age_sec": 5.2,
+    "last_heartbeat": "2026-12-22T14:04:10-05:00",
+    "heartbeat_age_sec": 5.5,
     "data_errors": {
       "stock": 0,
       "crypto": 0,
@@ -27,7 +27,7 @@
     "option_chain_lag_sec": {
       "QQQ": 902
     },
-    "loop_sec": 6.3,
+    "loop_sec": 5.2,
     "run_id": "51101542951",
     "run_url": "https://github.com/JH36-BH/trading-2/actions/runs/51101542951"
   },
@@ -38,10 +38,10 @@
       "strategy": "Buy-and-hold $3,000 of AMD from the first live price after the Dec 11 open",
       "is_benchmark": true,
       "cash": 3.32,
-      "equity": 3471.14,
-      "total_pct": 15.7045,
-      "total_pnl_usd": 471.14,
-      "today_pct": -6.3258,
+      "equity": 3473.56,
+      "total_pct": 15.7854,
+      "total_pnl_usd": 473.56,
+      "today_pct": -6.2603,
       "trades": 1,
       "win_rate_pct": null,
       "max_drawdown_pct": -9.9126,
@@ -4527,10 +4527,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3471.14
+          "equity": 3470.4
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3473.56
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     "BENCH_NVDA_HOLD": {
       "name": "BENCH_NVDA_HOLD",
@@ -4538,10 +4542,10 @@
       "strategy": "Buy-and-hold $3,000 of NVDA from the first live price after the Dec 11 open",
       "is_benchmark": true,
       "cash": 3.01,
-      "equity": 3238.87,
-      "total_pct": 7.9625,
-      "total_pnl_usd": 238.87,
-      "today_pct": -4.1278,
+      "equity": 3236.25,
+      "total_pct": 7.8749,
+      "total_pnl_usd": 236.25,
+      "today_pct": -4.2055,
       "trades": 1,
       "win_rate_pct": null,
       "max_drawdown_pct": -8.1992,
@@ -9027,10 +9031,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3238.87
+          "equity": 3237.29
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3236.25
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     }
   },
   "agents": [
@@ -9040,10 +9048,10 @@
       "strategy": "Buy-and-hold $3,000 of AMD from the first live price after the Dec 11 open",
       "is_benchmark": true,
       "cash": 3.32,
-      "equity": 3471.14,
-      "total_pct": 15.7045,
-      "total_pnl_usd": 471.14,
-      "today_pct": -6.3258,
+      "equity": 3473.56,
+      "total_pct": 15.7854,
+      "total_pnl_usd": 473.56,
+      "today_pct": -6.2603,
       "trades": 1,
       "win_rate_pct": null,
       "max_drawdown_pct": -9.9126,
@@ -13529,10 +13537,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3471.14
+          "equity": 3470.4
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3473.56
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "BENCH_NVDA_HOLD",
@@ -13540,10 +13552,10 @@
       "strategy": "Buy-and-hold $3,000 of NVDA from the first live price after the Dec 11 open",
       "is_benchmark": true,
       "cash": 3.01,
-      "equity": 3238.87,
-      "total_pct": 7.9625,
-      "total_pnl_usd": 238.87,
-      "today_pct": -4.1278,
+      "equity": 3236.25,
+      "total_pct": 7.8749,
+      "total_pnl_usd": 236.25,
+      "today_pct": -4.2055,
       "trades": 1,
       "win_rate_pct": null,
       "max_drawdown_pct": -8.1992,
@@ -18029,10 +18041,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3238.87
+          "equity": 3237.29
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3236.25
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C01_BTC_EMA_Cross",
@@ -22750,9 +22766,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2625.1
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2625.1
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C02_ETH_RSI_Reversion",
@@ -27470,9 +27490,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2772.8
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2772.8
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C03_SOL_Bollinger",
@@ -32190,9 +32214,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2800.12
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2800.12
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C04_BTC_Grid",
@@ -32200,10 +32228,10 @@
       "strategy": "BTC grid: 10 buy levels every 1% below anchor ($280 each), sell each lot +1% above its level; re-anchor if +4% with no lots",
       "is_benchmark": false,
       "cash": 1961.71,
-      "equity": 3065.73,
-      "total_pct": 2.191,
-      "total_pnl_usd": 65.73,
-      "today_pct": -0.1986,
+      "equity": 3065.27,
+      "total_pct": 2.1756,
+      "total_pnl_usd": 65.27,
+      "today_pct": -0.2137,
       "trades": 84,
       "win_rate_pct": 62.5,
       "max_drawdown_pct": -3.9209,
@@ -36917,10 +36945,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3065.73
+          "equity": 3065.6
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3065.27
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C05_Crypto_Donchian",
@@ -41638,9 +41670,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2961.61
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2961.61
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C06_Funding_Contrarian",
@@ -41648,10 +41684,10 @@
       "strategy": "Perp funding-rate positioning (OKX): long spot coins whose funding < -0.01%/8h or z<-1.5 vs 10-day history (crowded shorts); exit z>0.5",
       "is_benchmark": false,
       "cash": 3013.36,
-      "equity": 3014.35,
-      "total_pct": 0.4784,
-      "total_pnl_usd": 14.35,
-      "today_pct": -0.0896,
+      "equity": 3013.36,
+      "total_pct": 0.4452,
+      "total_pnl_usd": 13.36,
+      "today_pct": -0.1227,
       "trades": 18,
       "win_rate_pct": 55.6,
       "max_drawdown_pct": -1.9257,
@@ -46333,10 +46369,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3014.35
+          "equity": 3013.36
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3013.36
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C07_Crypto_XS_Momentum",
@@ -51054,9 +51094,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2928.38
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2928.38
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C08_ETH_BTC_RelValue",
@@ -51064,10 +51108,10 @@
       "strategy": "ETH/BTC log-ratio z-score (15-min, 1-day window): z<-2 hold ETH, z>2 hold BTC, exit |z|<0.3",
       "is_benchmark": false,
       "cash": 51.13,
-      "equity": 2883.19,
-      "total_pct": -3.8937,
-      "total_pnl_usd": -116.81,
-      "today_pct": -1.3695,
+      "equity": 2885.49,
+      "total_pct": -3.817,
+      "total_pnl_usd": -114.51,
+      "today_pct": -1.2908,
       "trades": 23,
       "win_rate_pct": 18.2,
       "max_drawdown_pct": -9.7363,
@@ -55781,10 +55825,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2883.19
+          "equity": 2885.07
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2885.49
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C09_BTC_OrderBook_Imbalance",
@@ -60358,9 +60406,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2958.47
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2958.47
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C10_Crypto_MACD_1h",
@@ -60368,10 +60420,10 @@
       "strategy": "Hourly MACD(12,26,9) histogram cross on ETH, SOL, AVAX, LINK: long when hist turns >0, exit when <0",
       "is_benchmark": false,
       "cash": 1489.3,
-      "equity": 2964.17,
-      "total_pct": -1.1942,
-      "total_pnl_usd": -35.83,
-      "today_pct": -3.6608,
+      "equity": 2964.9,
+      "total_pct": -1.17,
+      "total_pnl_usd": -35.1,
+      "today_pct": -3.6372,
       "trades": 78,
       "win_rate_pct": 28.9,
       "max_drawdown_pct": -6.3555,
@@ -65092,10 +65144,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2964.17
+          "equity": 2964.02
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2964.9
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "C11_Crypto_Kalman_Trend",
@@ -69813,9 +69869,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2703.72
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2703.72
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O01_SPY_0DTE_ORB",
@@ -74533,50 +74593,29 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 1178.0
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 1178.0
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O02_QQQ_EMA_VWAP_Opts",
       "class": "option",
       "strategy": "QQQ 5-min EMA9/21 cross confirmed by VWAP side -> buy ~0.40-delta 1-3DTE call/put; exit on opposite cross, +40%/-30%",
       "is_benchmark": false,
-      "cash": 6696.4,
-      "equity": 9545.97,
-      "total_pct": 218.1991,
-      "total_pnl_usd": 6545.97,
-      "today_pct": 8.9288,
-      "trades": 25,
-      "win_rate_pct": 83.3,
+      "cash": 9669.3,
+      "equity": 9669.3,
+      "total_pct": 222.31,
+      "total_pnl_usd": 6669.3,
+      "today_pct": 10.3361,
+      "trades": 26,
+      "win_rate_pct": 84.6,
       "max_drawdown_pct": -8.5649,
-      "open_positions": [
-        {
-          "symbol": "QQQ261223C00668000",
-          "qty": 14.0,
-          "avg_price": 1.4765,
-          "asset_type": "option",
-          "meta": {
-            "und": "QQQ",
-            "expiry": "2026-12-23",
-            "cp": "C",
-            "strike": 668.0
-          }
-        }
-      ],
+      "open_positions": [],
       "last_20_trades": [
-        {
-          "id": 293,
-          "ts": "2026-12-14T14:34:25-05:00",
-          "symbol": "QQQ261215P00636000",
-          "side": "SELL",
-          "qty": 3.0,
-          "price": 3.95,
-          "fee": 1.9500000000000002,
-          "notional": 1185.0000000000002,
-          "realized_pnl": 515.1,
-          "reason": "target hit +78%"
-        },
         {
           "id": 380,
           "ts": "2026-12-15T11:25:22-05:00",
@@ -74804,6 +74843,18 @@
           "notional": 2058.0,
           "realized_pnl": 0.0,
           "reason": "EMA9 x> EMA21 above VWAP | C668.0 exp 2026-12-23 d=0.42 iv=0.13"
+        },
+        {
+          "id": 1059,
+          "ts": "2026-12-22T13:54:07-05:00",
+          "symbol": "QQQ261223C00668000",
+          "side": "SELL",
+          "qty": 14.0,
+          "price": 2.13,
+          "fee": 9.1,
+          "notional": 2982.0,
+          "realized_pnl": 905.8,
+          "reason": "target hit +45%"
         }
       ],
       "equity_curve": [
@@ -79265,10 +79316,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 9545.97
+          "equity": 9669.3
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 9669.3
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O03_SPY_Straddle_Squeeze",
@@ -83938,9 +83993,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2628.6
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2628.6
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O04_IVR_Put_Credit_Spread",
@@ -88514,9 +88573,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 3046.8
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3046.8
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O05_NVDA_ORB30_Opts",
@@ -93210,9 +93273,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2794.8
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2794.8
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "O06_QQQ_RSI_Reversal_Opts",
@@ -97906,9 +97973,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2105.3
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2105.3
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S01_EMA_Cross_QQQ",
@@ -97916,10 +97987,10 @@
       "strategy": "5-min EMA(9)/EMA(21) trend: long QQQ when fast>slow, rotate to inverse PSQ when fast<slow",
       "is_benchmark": false,
       "cash": 89.32,
-      "equity": 3038.25,
-      "total_pct": 1.2749,
-      "total_pnl_usd": 38.25,
-      "today_pct": -1.1464,
+      "equity": 3036.7,
+      "total_pct": 1.2234,
+      "total_pnl_usd": 36.7,
+      "today_pct": -1.1966,
       "trades": 47,
       "win_rate_pct": 26.1,
       "max_drawdown_pct": -3.8238,
@@ -102633,10 +102704,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3038.25
+          "equity": 3036.35
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3036.7
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S02_MACD_SPY",
@@ -102644,10 +102719,10 @@
       "strategy": "15-min MACD(12,26,9) histogram sign: long SPY when >0, inverse SH when <0",
       "is_benchmark": false,
       "cash": 88.29,
-      "equity": 2981.46,
-      "total_pct": -0.6181,
-      "total_pnl_usd": -18.54,
-      "today_pct": 0.372,
+      "equity": 2979.34,
+      "total_pct": -0.6888,
+      "total_pnl_usd": -20.66,
+      "today_pct": 0.3006,
       "trades": 29,
       "win_rate_pct": 35.7,
       "max_drawdown_pct": -2.8907,
@@ -107361,10 +107436,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2981.46
+          "equity": 2980.27
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2979.34
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S03_RSI2_Connors",
@@ -111866,9 +111945,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2992.06
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2992.06
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S04_Bollinger_Reversion",
@@ -116586,9 +116669,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2976.24
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2976.24
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S05_Donchian_Turtle",
@@ -116596,10 +116683,10 @@
       "strategy": "Turtle: buy 20-day high breakout, exit 10-day low or 2xATR stop; ATR risk-parity sizing (1% risk/ATR)",
       "is_benchmark": false,
       "cash": 0.59,
-      "equity": 3099.33,
-      "total_pct": 3.3111,
-      "total_pnl_usd": 99.33,
-      "today_pct": -0.4356,
+      "equity": 3098.31,
+      "total_pct": 3.277,
+      "total_pnl_usd": 98.31,
+      "today_pct": -0.4685,
       "trades": 4,
       "win_rate_pct": null,
       "max_drawdown_pct": -1.5637,
@@ -121142,10 +121229,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3099.33
+          "equity": 3096.76
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3098.31
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S06_ORB15_Stocks",
@@ -121153,10 +121244,10 @@
       "strategy": "15-min opening-range breakout long on high-beta names, stop at range midpoint, 2R target, flat by close",
       "is_benchmark": false,
       "cash": 2011.4,
-      "equity": 3017.37,
-      "total_pct": 0.5791,
-      "total_pnl_usd": 17.37,
-      "today_pct": -0.1145,
+      "equity": 3017.77,
+      "total_pct": 0.5924,
+      "total_pnl_usd": 17.77,
+      "today_pct": -0.1013,
       "trades": 25,
       "win_rate_pct": 50.0,
       "max_drawdown_pct": -1.6191,
@@ -125870,10 +125961,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3017.37
+          "equity": 3017.49
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3017.77
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S07_VWAP_Reversion",
@@ -125881,10 +125976,10 @@
       "strategy": "Intraday buy when price < VWAP - 2 sigma of VWAP deviation (after 10:00), exit at VWAP or -3.5 sigma stop",
       "is_benchmark": false,
       "cash": 1949.23,
-      "equity": 2958.66,
-      "total_pct": -1.3779,
-      "total_pnl_usd": -41.34,
-      "today_pct": -0.7126,
+      "equity": 2959.26,
+      "total_pct": -1.3581,
+      "total_pnl_usd": -40.74,
+      "today_pct": -0.6927,
       "trades": 97,
       "win_rate_pct": 27.1,
       "max_drawdown_pct": -2.9373,
@@ -130598,10 +130693,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2958.66
+          "equity": 2959.04
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2959.26
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S08_ATR_Vol_Breakout",
@@ -135247,9 +135346,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 3006.32
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3006.32
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S09_Keltner_Trend",
@@ -135257,10 +135360,10 @@
       "strategy": "15-min Keltner channel (EMA20 +/- 2xATR) upper-band breakout long, exit on close below EMA20",
       "is_benchmark": false,
       "cash": 1068.51,
-      "equity": 3135.34,
-      "total_pct": 4.5112,
-      "total_pnl_usd": 135.34,
-      "today_pct": 0.433,
+      "equity": 3134.65,
+      "total_pct": 4.4884,
+      "total_pnl_usd": 134.65,
+      "today_pct": 0.4111,
       "trades": 14,
       "win_rate_pct": 50.0,
       "max_drawdown_pct": -1.2802,
@@ -139909,10 +140012,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3135.34
+          "equity": 3133.17
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3134.65
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S10_Gap_Fade",
@@ -139920,10 +140027,10 @@
       "strategy": "Fade opening gap-downs >1% in mega-caps: buy at 9:35, target prior close (gap fill), -1.5% stop, flat by close",
       "is_benchmark": false,
       "cash": 962.63,
-      "equity": 2976.55,
-      "total_pct": -0.7816,
-      "total_pnl_usd": -23.45,
-      "today_pct": -0.0572,
+      "equity": 2976.44,
+      "total_pct": -0.7852,
+      "total_pnl_usd": -23.56,
+      "today_pct": -0.0609,
       "trades": 26,
       "win_rate_pct": 41.7,
       "max_drawdown_pct": -1.5873,
@@ -144644,10 +144751,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2976.55
+          "equity": 2975.85
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2976.44
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S11_XS_Momentum",
@@ -144655,10 +144766,10 @@
       "strategy": "Cross-sectional momentum: rank 25 mega-caps by vol-adjusted 20-day return, hold top 3 (buffer: keep while top 5)",
       "is_benchmark": false,
       "cash": 24.03,
-      "equity": 3163.18,
-      "total_pct": 5.4392,
-      "total_pnl_usd": 163.18,
-      "today_pct": 0.0223,
+      "equity": 3161.44,
+      "total_pct": 5.3814,
+      "total_pnl_usd": 161.44,
+      "today_pct": -0.0325,
       "trades": 9,
       "win_rate_pct": 33.3,
       "max_drawdown_pct": -3.4321,
@@ -149254,10 +149365,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3163.18
+          "equity": 3161.52
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3161.44
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S12_Pairs_KO_PEP",
@@ -153734,9 +153849,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 3000.0
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3000.0
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S13_ZScore_StatArb",
@@ -153744,10 +153863,10 @@
       "strategy": "Intraday z-score stat-arb on 4 sector pairs (15-min log-ratio, 5-day window): |z|>2 buy cheap leg, exit |z|<0.3",
       "is_benchmark": false,
       "cash": 1548.04,
-      "equity": 3058.07,
-      "total_pct": 1.9358,
-      "total_pnl_usd": 58.07,
-      "today_pct": 0.2406,
+      "equity": 3056.5,
+      "total_pct": 1.8834,
+      "total_pnl_usd": 56.5,
+      "today_pct": 0.1891,
       "trades": 22,
       "win_rate_pct": 80.0,
       "max_drawdown_pct": -2.262,
@@ -158468,10 +158587,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3058.07
+          "equity": 3057.56
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3056.5
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S14_OU_Reversion",
@@ -158479,10 +158602,10 @@
       "strategy": "Ornstein-Uhlenbeck fit (AR1) on 15-min log prices of defensive ETFs; buy < mu-1.5 sigma_eq if half-life<40 bars, exit at mu",
       "is_benchmark": false,
       "cash": 2401.23,
-      "equity": 2994.66,
-      "total_pct": -0.1782,
-      "total_pnl_usd": -5.34,
-      "today_pct": 0.0841,
+      "equity": 2994.44,
+      "total_pct": -0.1854,
+      "total_pnl_usd": -5.56,
+      "today_pct": 0.0768,
       "trades": 25,
       "win_rate_pct": 16.7,
       "max_drawdown_pct": -0.4193,
@@ -163196,10 +163319,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 2994.66
+          "equity": 2994.49
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2994.44
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S15_Kalman_Trend_SPY",
@@ -163207,10 +163334,10 @@
       "strategy": "Local-linear-trend Kalman filter on 5-min SPY; slope z>+0.5 long SPY, z<-0.5 long SH, else cash",
       "is_benchmark": false,
       "cash": 90.31,
-      "equity": 3028.64,
-      "total_pct": 0.9548,
-      "total_pnl_usd": 28.64,
-      "today_pct": -0.1966,
+      "equity": 3026.49,
+      "total_pct": 0.883,
+      "total_pnl_usd": 26.49,
+      "today_pct": -0.2675,
       "trades": 43,
       "win_rate_pct": 33.3,
       "max_drawdown_pct": -1.5466,
@@ -167924,10 +168051,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3028.64
+          "equity": 3027.44
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3026.49
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S16_Hurst_Regime_QQQ",
@@ -172597,9 +172728,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 2961.14
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 2961.14
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S17_Sector_Rotation",
@@ -172607,10 +172742,10 @@
       "strategy": "Relative-strength sector rotation: hold top-3 SPDR sector ETFs by 10-day return, keep while in top 4 (daily 15:50)",
       "is_benchmark": false,
       "cash": 29.78,
-      "equity": 3049.65,
-      "total_pct": 1.655,
-      "total_pnl_usd": 49.65,
-      "today_pct": -0.3993,
+      "equity": 3050.55,
+      "total_pct": 1.6851,
+      "total_pnl_usd": 50.55,
+      "today_pct": -0.3699,
       "trades": 9,
       "win_rate_pct": 33.3,
       "max_drawdown_pct": -2.7196,
@@ -177206,10 +177341,14 @@
         },
         {
           "t": "2026-12-22T13:45-05:00",
-          "equity": 3049.65
+          "equity": 3049.45
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3050.55
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     },
     {
       "name": "S18_Overnight_Drift",
@@ -181927,9 +182066,13 @@
         {
           "t": "2026-12-22T13:45-05:00",
           "equity": 3065.48
+        },
+        {
+          "t": "2026-12-22T14:00-05:00",
+          "equity": 3065.48
         }
       ],
-      "equity_as_of": "2026-12-22T13:45:08-05:00"
+      "equity_as_of": "2026-12-22T14:03:07-05:00"
     }
   ]
 }
