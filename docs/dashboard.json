@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T13:33:26-05:00",
+  "last_updated": "2026-12-31T13:35:28-05:00",
   "paper_only": true,
   "repo": "JH36-BH/trading-2",
   "competition": {
@@ -17,8 +17,8 @@
   },
   "engine": {
     "status": "ok",
-    "last_heartbeat": "2026-12-31T13:33:21-05:00",
-    "heartbeat_age_sec": 5.6,
+    "last_heartbeat": "2026-12-31T13:35:21-05:00",
+    "heartbeat_age_sec": 7.2,
     "data_errors": {
       "stock": 0,
       "crypto": 0,
@@ -29,7 +29,7 @@
       "SPY": 905,
       "NVDA": 907
     },
-    "loop_sec": 1.6,
+    "loop_sec": 1.4,
     "run_id": "52973167746",
     "run_url": "https://github.com/JH36-BH/trading-2/actions/runs/52973167746"
   },
@@ -284396,36 +284396,16 @@
       "class": "stock",
       "strategy": "Local-linear-trend Kalman filter on 5-min SPY; slope z>+0.5 long SPY, z<-0.5 long SH, else cash",
       "is_benchmark": false,
-      "cash": 90.22,
+      "cash": 3051.98,
       "equity": 3055.91,
       "total_pct": 1.8635,
       "total_pnl_usd": 55.91,
       "today_pct": 0.2038,
-      "trades": 71,
-      "win_rate_pct": 31.4,
+      "trades": 72,
+      "win_rate_pct": 33.3,
       "max_drawdown_pct": -1.5466,
-      "open_positions": [
-        {
-          "symbol": "SH",
-          "qty": 86.983,
-          "avg_price": 33.865156042098995,
-          "asset_type": "stock",
-          "meta": {}
-        }
-      ],
+      "open_positions": [],
       "last_20_trades": [
-        {
-          "id": 1225,
-          "ts": "2026-12-24T11:50:55-05:00",
-          "symbol": "SPY",
-          "side": "SELL",
-          "qty": 4.01,
-          "price": 739.1881501525879,
-          "fee": 0.0,
-          "notional": 2964.1444821118776,
-          "realized_pnl": 21.70453623059121,
-          "reason": "Kalman slope neutral z=0.41"
-        },
         {
           "id": 1400,
           "ts": "2026-12-28T09:35:30-05:00",
@@ -284653,6 +284633,18 @@
           "notional": 2945.692868009897,
           "realized_pnl": 0.0,
           "reason": "Kalman slope z=-1.17"
+        },
+        {
+          "id": 2100,
+          "ts": "2026-12-31T13:35:20-05:00",
+          "symbol": "SH",
+          "side": "SELL",
+          "qty": 86.983,
+          "price": 34.049882525253295,
+          "fee": 0.0,
+          "notional": 2961.7609316941075,
+          "realized_pnl": 16.068063684210482,
+          "reason": "Kalman slope neutral z=-0.37"
         }
       ],
       "equity_curve": [
