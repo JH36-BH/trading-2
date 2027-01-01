@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01T17:01:17-05:00",
+  "last_updated": "2027-01-01T17:17:16-05:00",
   "paper_only": true,
   "repo": "JH36-BH/trading-2",
   "competition": {
@@ -17,15 +17,15 @@
   },
   "engine": {
     "status": "ok",
-    "last_heartbeat": "2027-01-01T17:01:11-05:00",
-    "heartbeat_age_sec": 6.9,
+    "last_heartbeat": "2027-01-01T17:17:09-05:00",
+    "heartbeat_age_sec": 7.4,
     "data_errors": {
       "stock": 0,
       "crypto": 0,
       "options": 0
     },
     "option_chain_lag_sec": {},
-    "loop_sec": 4.5,
+    "loop_sec": 2.9,
     "run_id": "53192201928",
     "run_url": "https://github.com/JH36-BH/trading-2/actions/runs/53192201928"
   },
@@ -8420,7 +8420,7 @@
           "equity": 3421.86
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     "BENCH_NVDA_HOLD": {
       "name": "BENCH_NVDA_HOLD",
@@ -16812,7 +16812,7 @@
           "equity": 3220.03
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     }
   },
   "agents": [
@@ -25206,7 +25206,7 @@
           "equity": 3421.86
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "BENCH_NVDA_HOLD",
@@ -33598,7 +33598,7 @@
           "equity": 3220.03
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C01_BTC_EMA_Cross",
@@ -42210,7 +42210,7 @@
           "equity": 2642.85
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C02_ETH_RSI_Reversion",
@@ -42218,10 +42218,10 @@
       "strategy": "ETH 5-min RSI(14)<25 buy, exit RSI>55, -3% stop or 24h time stop",
       "is_benchmark": false,
       "cash": 45.01,
-      "equity": 2547.95,
-      "total_pct": -15.0684,
-      "total_pnl_usd": -452.05,
-      "today_pct": -1.0309,
+      "equity": 2549.32,
+      "total_pct": -15.0226,
+      "total_pnl_usd": -450.68,
+      "today_pct": -0.9775,
       "trades": 61,
       "win_rate_pct": 53.3,
       "max_drawdown_pct": -17.0461,
@@ -50827,10 +50827,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2547.95
+          "equity": 2549.32
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C03_SOL_Bollinger",
@@ -50838,10 +50838,10 @@
       "strategy": "SOL 15-min Bollinger(20,2): buy close below lower band, exit at middle band, -4% stop",
       "is_benchmark": false,
       "cash": 44.57,
-      "equity": 2540.35,
-      "total_pct": -15.3217,
-      "total_pnl_usd": -459.65,
-      "today_pct": -0.704,
+      "equity": 2538.25,
+      "total_pct": -15.3918,
+      "total_pnl_usd": -461.75,
+      "today_pct": -0.7862,
       "trades": 77,
       "win_rate_pct": 31.6,
       "max_drawdown_pct": -17.8449,
@@ -59447,10 +59447,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2540.35
+          "equity": 2538.25
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C04_BTC_Grid",
@@ -59458,10 +59458,10 @@
       "strategy": "BTC grid: 10 buy levels every 1% below anchor ($280 each), sell each lot +1% above its level; re-anchor if +4% with no lots",
       "is_benchmark": false,
       "cash": 1168.32,
-      "equity": 3067.5,
-      "total_pct": 2.2499,
-      "total_pnl_usd": 67.5,
-      "today_pct": -1.2715,
+      "equity": 3066.88,
+      "total_pct": 2.2293,
+      "total_pnl_usd": 66.88,
+      "today_pct": -1.2914,
       "trades": 135,
       "win_rate_pct": 65.6,
       "max_drawdown_pct": -3.9209,
@@ -68067,10 +68067,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 3067.5
+          "equity": 3066.88
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C05_Crypto_Donchian",
@@ -76682,22 +76682,29 @@
           "equity": 2717.85
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C06_Funding_Contrarian",
       "class": "crypto",
       "strategy": "Perp funding-rate positioning (OKX): long spot coins whose funding < -0.01%/8h or z<-1.5 vs 10-day history (crowded shorts); exit z>0.5",
       "is_benchmark": false,
-      "cash": 1768.26,
-      "equity": 2939.34,
-      "total_pct": -2.0221,
-      "total_pnl_usd": -60.66,
-      "today_pct": -0.9306,
-      "trades": 44,
+      "cash": 1166.7,
+      "equity": 2936.52,
+      "total_pct": -2.116,
+      "total_pnl_usd": -63.48,
+      "today_pct": -1.0256,
+      "trades": 45,
       "win_rate_pct": 47.6,
       "max_drawdown_pct": -3.9581,
       "open_positions": [
+        {
+          "symbol": "BTC-USD",
+          "qty": 0.012556939179104751,
+          "avg_price": 47906.596055587506,
+          "asset_type": "crypto",
+          "meta": {}
+        },
         {
           "symbol": "DOGE-USD",
           "qty": 12903.225806451614,
@@ -76714,18 +76721,6 @@
         }
       ],
       "last_20_trades": [
-        {
-          "id": 1305,
-          "ts": "2026-12-26T03:59:04-05:00",
-          "symbol": "ETH-USD",
-          "side": "BUY",
-          "qty": 0.38299502106472616,
-          "price": 1566.7666609999999,
-          "fee": 1.500159575833014,
-          "notional": 600.0638303332056,
-          "realized_pnl": 0.0,
-          "reason": "funding -0.0019% z=-1.53"
-        },
         {
           "id": 1308,
           "ts": "2026-12-26T06:37:33-05:00",
@@ -76953,6 +76948,18 @@
           "notional": 600.1890451612904,
           "realized_pnl": 0.0,
           "reason": "funding 0.0012% z=-1.62"
+        },
+        {
+          "id": 2162,
+          "ts": "2027-01-01T17:17:07-05:00",
+          "symbol": "BTC-USD",
+          "side": "BUY",
+          "qty": 0.012556939179104751,
+          "price": 47787.128235,
+          "fee": 1.500150156977436,
+          "notional": 600.0600627909744,
+          "realized_pnl": 0.0,
+          "reason": "funding -0.0014% z=-1.58"
         }
       ],
       "equity_curve": [
@@ -85306,10 +85313,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2939.34
+          "equity": 2936.52
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C07_Crypto_XS_Momentum",
@@ -85317,10 +85324,10 @@
       "strategy": "Cross-sectional momentum over 10 coins: every 4h rank 72h return / 72h vol, hold top 3 with positive score",
       "is_benchmark": false,
       "cash": 43.07,
-      "equity": 2492.61,
-      "total_pct": -16.9129,
-      "total_pnl_usd": -507.39,
-      "today_pct": -1.4482,
+      "equity": 2488.15,
+      "total_pct": -17.0618,
+      "total_pnl_usd": -511.85,
+      "today_pct": -1.6248,
       "trades": 99,
       "win_rate_pct": 18.8,
       "max_drawdown_pct": -22.6645,
@@ -93940,10 +93947,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2492.61
+          "equity": 2488.15
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C08_ETH_BTC_RelValue",
@@ -93951,10 +93958,10 @@
       "strategy": "ETH/BTC log-ratio z-score (15-min, 1-day window): z<-2 hold ETH, z>2 hold BTC, exit |z|<0.3",
       "is_benchmark": false,
       "cash": 52.05,
-      "equity": 2892.08,
-      "total_pct": -3.5974,
-      "total_pnl_usd": -107.92,
-      "today_pct": -2.5696,
+      "equity": 2891.15,
+      "total_pct": -3.6283,
+      "total_pnl_usd": -108.85,
+      "today_pct": -2.6008,
       "trades": 47,
       "win_rate_pct": 39.1,
       "max_drawdown_pct": -9.7363,
@@ -102560,10 +102567,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2892.08
+          "equity": 2891.15
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C09_BTC_OrderBook_Imbalance",
@@ -111175,43 +111182,23 @@
           "equity": 2811.69
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C10_Crypto_MACD_1h",
       "class": "crypto",
       "strategy": "Hourly MACD(12,26,9) histogram cross on ETH, SOL, AVAX, LINK: long when hist turns >0, exit when <0",
       "is_benchmark": false,
-      "cash": 2085.85,
-      "equity": 2816.49,
-      "total_pct": -6.117,
-      "total_pnl_usd": -183.51,
-      "today_pct": -1.293,
-      "trades": 151,
-      "win_rate_pct": 29.3,
+      "cash": 2815.02,
+      "equity": 2815.02,
+      "total_pct": -6.166,
+      "total_pnl_usd": -184.98,
+      "today_pct": -1.3445,
+      "trades": 152,
+      "win_rate_pct": 28.9,
       "max_drawdown_pct": -10.8825,
-      "open_positions": [
-        {
-          "symbol": "SOL-USD",
-          "qty": 12.31793591344153,
-          "avg_price": 60.23622302,
-          "asset_type": "crypto",
-          "meta": {}
-        }
-      ],
+      "open_positions": [],
       "last_20_trades": [
-        {
-          "id": 1762,
-          "ts": "2026-12-30T13:04:07-05:00",
-          "symbol": "ETH-USD",
-          "side": "SELL",
-          "qty": 0.4794795702826337,
-          "price": 1554.494535,
-          "fee": 1.8633709291212563,
-          "notional": 745.3483716485025,
-          "realized_pnl": 1.522357612418523,
-          "reason": "MACD hist<0"
-        },
         {
           "id": 1763,
           "ts": "2026-12-30T13:04:07-05:00",
@@ -111438,6 +111425,18 @@
           "fee": 1.8249184320323018,
           "notional": 729.9673728129206,
           "realized_pnl": -13.881585825706596,
+          "reason": "MACD hist<0"
+        },
+        {
+          "id": 2161,
+          "ts": "2027-01-01T17:04:08-05:00",
+          "symbol": "SOL-USD",
+          "side": "SELL",
+          "qty": 12.31793591344153,
+          "price": 59.344065,
+          "fee": 1.8274909737827716,
+          "notional": 730.9963895131086,
+          "realized_pnl": -12.817036288805589,
           "reason": "MACD hist<0"
         }
       ],
@@ -119792,10 +119791,10 @@
         },
         {
           "t": "2027-01-01T17:00-05:00",
-          "equity": 2816.49
+          "equity": 2815.02
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "C11_Crypto_Kalman_Trend",
@@ -128407,7 +128406,7 @@
           "equity": 2698.01
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O01_SPY_0DTE_ORB",
@@ -137019,7 +137018,7 @@
           "equity": 602.5
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O02_QQQ_EMA_VWAP_Opts",
@@ -145631,7 +145630,7 @@
           "equity": 15348.4
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O03_SPY_Straddle_Squeeze",
@@ -154243,7 +154242,7 @@
           "equity": 2158.8
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O04_IVR_Put_Credit_Spread",
@@ -162711,7 +162710,7 @@
           "equity": 3046.8
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O05_NVDA_ORB30_Opts",
@@ -171323,7 +171322,7 @@
           "equity": 1983.7
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "O06_QQQ_RSI_Reversal_Opts",
@@ -179935,7 +179934,7 @@
           "equity": 1778.6
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S01_EMA_Cross_QQQ",
@@ -188555,7 +188554,7 @@
           "equity": 3106.83
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S02_MACD_SPY",
@@ -197175,7 +197174,7 @@
           "equity": 3049.06
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S03_RSI2_Connors",
@@ -205629,7 +205628,7 @@
           "equity": 2989.76
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S04_Bollinger_Reversion",
@@ -214241,7 +214240,7 @@
           "equity": 2953.6
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S05_Donchian_Turtle",
@@ -222690,7 +222689,7 @@
           "equity": 3045.33
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S06_ORB15_Stocks",
@@ -231302,7 +231301,7 @@
           "equity": 3039.36
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S07_VWAP_Reversion",
@@ -239914,7 +239913,7 @@
           "equity": 2846.78
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S08_ATR_Vol_Breakout",
@@ -248502,7 +248501,7 @@
           "equity": 3014.24
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S09_Keltner_Trend",
@@ -257114,7 +257113,7 @@
           "equity": 3087.33
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S10_Gap_Fade",
@@ -265726,7 +265725,7 @@
           "equity": 3115.17
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S11_XS_Momentum",
@@ -274252,7 +274251,7 @@
           "equity": 3107.31
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S12_Pairs_KO_PEP",
@@ -282623,7 +282622,7 @@
           "equity": 3000.0
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S13_ZScore_StatArb",
@@ -291243,7 +291242,7 @@
           "equity": 3049.15
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S14_OU_Reversion",
@@ -299863,7 +299862,7 @@
           "equity": 2968.19
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S15_Kalman_Trend_SPY",
@@ -308483,7 +308482,7 @@
           "equity": 3053.95
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S16_Hurst_Regime_QQQ",
@@ -317095,7 +317094,7 @@
           "equity": 2944.84
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S17_Sector_Rotation",
@@ -325645,7 +325644,7 @@
           "equity": 3044.06
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     },
     {
       "name": "S18_Overnight_Drift",
@@ -334272,7 +334271,7 @@
           "equity": 3043.21
         }
       ],
-      "equity_as_of": "2027-01-01T17:01:10-05:00"
+      "equity_as_of": "2027-01-01T17:13:08-05:00"
     }
   ]
 }
